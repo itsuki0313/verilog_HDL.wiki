@@ -7,3 +7,8 @@
 3 gtkwave ファイル.vcd
 ```
 
+### 参考文献
+1.Verilog-HDL Simulation環境
+http://altmo.html.xdomain.jp/src_00/2015_0100/00.html
+2.Verilog-HDL 入門
+  http://cas.eedept.kobe-u.ac.jp/~arai/Verilog/chap4.html
